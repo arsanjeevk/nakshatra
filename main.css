@@ -1,0 +1,327 @@
+/* Nakshatra visual system inspired by the full-bleed editorial layout of SpaceX.
+   D-DIN is distributed under the SIL Open Font License in assets/fonts. */
+@font-face{font-family:D-DIN;src:url('assets/fonts/D-DIN.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:D-DIN;src:url('assets/fonts/D-DIN-Bold.woff2') format('woff2');font-style:normal;font-weight:700 900;font-display:swap}
+:root{--void:#000;--mid:#080808;--blue:#0b0b0b;--paper:#fff;--muted:#b9b9b9;--gold:#fff;--line:rgba(255,255,255,.24);--display:D-DIN,Arial,sans-serif;--body:D-DIN,Arial,sans-serif;--serif:D-DIN,Arial,sans-serif;--subheading-size:clamp(18px,1.55vw,22px)}
+html{scroll-padding-top:72px}
+body{background:#000;color:#fff;font-size:16px;line-height:1.55}
+h1,h2,h3{font-weight:700;letter-spacing:-.015em;line-height:1.06;text-transform:uppercase}
+h1 em,h2 em,h3 em{color:inherit!important;font-style:normal}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.site-header,.members-page .site-header{height:78px;padding:0 clamp(24px,4vw,64px);border:0;background:linear-gradient(to bottom,rgba(0,0,0,.64),transparent);box-shadow:none;backdrop-filter:none}
+.site-header.scrolled,.site-header:has(.mobile-nav.open),.members-page .site-header.scrolled,.members-page .site-header:has(.mobile-nav.open){background:rgba(0,0,0,.96);box-shadow:none;backdrop-filter:none;border-bottom:0}
+.brand{gap:10px;min-width:260px}
+.brand-mark,.members-page .brand-mark{width:86px;height:66px;background:transparent;flex:none}
+.brand-mark img{width:110px;height:77px;max-width:none;object-fit:contain;object-position:center;filter:none;mix-blend-mode:normal}
+.brand-type{transform:translateY(6px)}
+.brand-type strong,.members-page .brand-type strong{font:700 21px/1 D-DIN,Arial,sans-serif;letter-spacing:.12em;color:#fff}
+.brand-type small,.members-page .brand-type small{font:400 12px/1 D-DIN,Arial,sans-serif;letter-spacing:.13em;color:#fff;opacity:.78;margin-top:6px}
+.desktop-nav{gap:clamp(12px,1.2vw,24px)}
+.desktop-nav a,.members-page .desktop-nav a{position:relative;color:#fff;font:700 16px/1 D-DIN,Arial,sans-serif;letter-spacing:.01em;text-transform:uppercase;padding:15px 0}
+.desktop-nav a:after{content:'';position:absolute;bottom:6px;left:0;width:100%;height:1px;background:#fff;transform:scaleX(0);transform-origin:right;transition:transform .25s}
+.desktop-nav a:hover:after,.desktop-nav a[aria-current]:after{transform:scaleX(1);transform-origin:left}
+.desktop-nav a:hover,.desktop-nav a[aria-current],.members-page .desktop-nav a:hover,.members-page .desktop-nav a[aria-current]{color:#fff}
+.menu-toggle,.members-page .menu-toggle{color:#fff}
+.mobile-nav{background:#000}
+.mobile-nav a{color:#fff;text-transform:uppercase;letter-spacing:0}
+.mobile-nav a span,.mobile-nav a[aria-current]{color:#fff}
+.eyebrow,.members-label,.editorial-list article>span{color:#fff!important;font-size:13px;letter-spacing:.08em;font-weight:400}
+.section-pad{padding:clamp(90px,10vw,150px) clamp(24px,7vw,130px)}
+.hero{height:auto;min-height:100svh;max-height:none;display:flex;align-items:center;justify-content:center;padding:clamp(115px,13vh,160px) 24px clamp(85px,9vh,120px);background:#050505}
+.hero-nebula{inset:0;background-color:#000;background-image:url('assets/milky-way-linked-hero.webp');background-repeat:no-repeat;background-size:cover;background-position:center 48%;filter:brightness(.95) saturate(1.05);animation:none}
+#starfield{opacity:.12}
+.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.7),transparent 80%),linear-gradient(0deg,rgba(0,0,0,.79),transparent 62%)}
+.hero-content{position:relative;top:auto;bottom:auto;left:auto;right:auto;transform:none;width:100%;max-width:940px;text-align:center}
+.hero h1{margin:0 0 24px;font-size:clamp(52px,5.6vw,78px);line-height:1;letter-spacing:-.02em;white-space:normal;text-transform:uppercase}
+.hero h1 em{color:#fff}
+.hero-copy{max-width:900px;margin:0 auto}
+.hero-copy p{color:#fff;font-size:clamp(17px,1.45vw,21px);line-height:1.5;margin:0 auto 18px}
+.hero-image-credit{color:#ddd;right:30px;bottom:17px;font-size:10px}
+.button,.arrow-link,.text-link,.members-application-links a,.object-text .text-link,.ado-details>div .text-link,.members-source .text-link{min-height:50px;display:inline-flex;justify-content:center;align-items:center;gap:21px;padding:11px 23px;border:1.5px solid #fff;border-radius:0;background:transparent;color:#fff;font:700 16px/1.15 D-DIN,Arial,sans-serif;letter-spacing:.01em;text-transform:uppercase;box-shadow:inset 0 0 0 0 #fff;transition:box-shadow .32s ease,color .32s ease,border-color .32s ease}
+.button::after,.arrow-link::after,.text-link::after,.members-application-links a::after{width:7px;height:7px;margin-right:2px;border-top:1.25px solid currentColor;border-right:1.25px solid currentColor;flex:none}
+.button:hover,.arrow-link:hover,.text-link:hover,.members-application-links a:hover,.object-text .text-link:hover,.ado-details>div .text-link:hover,.members-source .text-link:hover{color:#000;background:transparent;border-color:#fff;box-shadow:inset 0 -60px 0 0 #fff}
+.button-light,.button-dark,.button-ghost,.members-application-links .members-join,.members-application-links .members-visit{background:transparent;color:#fff;border-color:#fff}
+.hero-ctas{gap:13px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.mission-overview{display:block;min-height:0;color:#fff;background-color:#000;background-image:linear-gradient(180deg,#000 0%,transparent 10%,transparent 86%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.28) 18%,rgba(0,0,0,.28) 82%,rgba(0,0,0,.72)),url('assets/mission-starfield.webp');background-size:cover;background-position:center;background-repeat:no-repeat}
+.mission-overview:before{display:none}
+.mission-intro{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:clamp(80px,9vw,135px)}
+.mission-intro h2{margin:20px 0 0;font-size:clamp(52px,6vw,84px);line-height:1;text-transform:uppercase}
+.mission-intro>p{max-width:850px;margin:24px auto 0;font-size:clamp(20px,1.9vw,28px);line-height:1.4}
+.mission-features{margin-top:0}
+.mission-feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(40px,7vw,130px);padding:clamp(64px,7vw,115px) 0}
+.mission-feature:first-child{padding-top:0}
+.mission-feature:last-child{padding-bottom:0}
+.mission-feature-copy{max-width:600px}
+.mission-feature-copy h3{margin:20px 0 25px;font-size:clamp(39px,4.2vw,66px);line-height:1.02;text-transform:uppercase}
+.mission-feature-copy>p:last-child{max-width:560px;margin:0;color:#c8d0da;font-size:clamp(18px,1.5vw,22px);line-height:1.5}
+.mission-feature-media{aspect-ratio:1.25;margin:0;overflow:hidden;background:#101827}
+.mission-feature-media img{display:block;width:100%;height:100%;object-fit:cover}
+.mission-feature-reverse .mission-feature-media{order:-1}
+.video-links{background:#000;border:0;padding:100px clamp(24px,7vw,130px)}
+.video-links .eyebrow{margin-bottom:35px}
+.video-grid{gap:20px}
+.video-card figcaption{font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:#fff}
+.video-frame{border:1px solid #333}
+.join-band{min-height:82svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding:70px clamp(24px,7vw,130px) clamp(115px,15vh,190px);background:linear-gradient(90deg,rgba(0,0,0,.45),transparent 72%),linear-gradient(0deg,rgba(0,0,0,.4),transparent 70%),url('assets/comet-lunar-horizon.webp') center/cover no-repeat}
+.join-band h2{font-size:clamp(46px,5.3vw,78px);line-height:.98;margin:20px 0 22px}
+.join-band>p:not(.eyebrow){color:#fff;font-size:clamp(18px,1.7vw,23px);max-width:620px}
+.join-band>div{justify-content:flex-start}
+.page-hero{min-height:85svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:150px clamp(24px,7vw,130px) clamp(95px,11vh,145px);background-color:#080808;background-size:cover;background-position:center}
+.page-hero:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.9),rgba(0,0,0,.12) 80%),linear-gradient(90deg,rgba(0,0,0,.45),transparent);pointer-events:none}
+.page-hero>*{position:relative;z-index:1}
+.page-hero-glow{display:none}
+.page-hero .eyebrow{margin-bottom:15px}
+.page-hero h1{font-size:clamp(50px,6.2vw,96px);line-height:.98;margin:0 0 20px;max-width:950px}
+.page-hero>p:last-child{font-size:clamp(18px,1.7vw,23px);color:#fff;max-width:740px;margin-bottom:0}
+body[data-page='objects-of-interest'] .page-hero{background-image:url('assets/sombrero-galaxy.webp');background-position:center 48%}
+body[data-page='events'] .page-hero{background-image:url('assets/meteor-night.webp');background-position:center 48%}
+body[data-page='activities-around'] .page-hero{background-image:url('assets/pillars-webb.webp');background-position:center 52%}
+body[data-page='ado'] .page-hero{background-image:url('assets/iss-milky-way.webp');background-position:center 48%}
+body[data-page='gallery'] .page-hero{background-image:url('assets/lunar-eclipse.webp');background-position:center 48%}
+.objects-intro,.object-list,.gallery-section{background:#000;color:#fff}
+.objects-intro{display:block;padding-bottom:40px}
+.objects-intro h2{text-align:left!important;font-size:clamp(42px,5vw,70px)}
+.object-item{border-color:#333;min-height:560px}
+.object-photo{background:#0a0a0a}
+.object-photo img{filter:saturate(.82);max-height:none}
+.object-text h2{font-size:clamp(42px,5vw,70px)}
+.object-text p,.ado-feature p{color:#c7c7c7;font-size:18px;line-height:1.55}
+.notice{background:#101010;border-left:2px solid #fff}
+.status-dot{background:#fff}
+.event-feature,.editorial-list>article{border-color:#333}
+.event-feature h3{font-size:clamp(34px,4vw,58px)}
+.event-feature p,.editorial-list article p{color:#c7c7c7;font-size:18px}
+.editorial-list h2{font-size:clamp(44px,5.2vw,78px)}
+.ado-feature{background:#000;color:#fff}
+.ado-feature>div:first-child{min-height:760px;background:#080808}
+.ado-feature img{filter:grayscale(.25) brightness(.78)}
+.ado-feature h2{font-size:clamp(44px,5vw,74px)}
+.ado-metrics{border-color:#333}
+.ado-metrics p{font-size:14px}
+.ado-details{background:#090909}
+.ado-details>div{color:#d1d1d1;font-size:18px}
+.gallery-section .eyebrow{color:#fff}
+.gallery-grid{gap:8px}
+.gallery-item{background:#0d0d0d}
+.gallery-item img{filter:brightness(.82)}
+.gallery-item small{color:#fff}
+.gallery-item strong{font-size:clamp(23px,2.7vw,39px);letter-spacing:0}
+.members-page .site-header{background:linear-gradient(to bottom,rgba(0,0,0,.65),transparent);border:0}
+.members-page .site-header.scrolled,.members-page .site-header:has(.mobile-nav.open){border-bottom:0}
+.members-redesign{background:#000;color:#fff;font-family:D-DIN,Arial,sans-serif}
+.members-redesign h1,.members-redesign h2,.members-redesign h3{font-family:D-DIN,Arial,sans-serif;color:#fff;letter-spacing:-.015em;line-height:1.05;text-transform:uppercase}
+.members-page-head{min-height:85svh;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;text-align:left;padding:150px clamp(24px,7vw,130px) clamp(95px,11vh,145px);background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.18) 80%),url('assets/home-1.jpg') center 43%/cover no-repeat}
+.members-page-head h1{font-size:clamp(50px,6.2vw,96px);margin-bottom:20px}
+.members-page-head p{max-width:740px;margin:0;color:#fff;font-size:clamp(18px,1.7vw,23px)}
+.members-intro{background-color:#02040a;background-image:linear-gradient(to bottom,#000 0%,rgba(0,2,10,.48) 24%,rgba(0,2,10,.58) 68%,#02040a 100%),linear-gradient(90deg,rgba(0,0,0,.46),rgba(0,0,0,.16)),url('assets/star-trails-madeira.webp');background-size:cover;background-position:center 42%;padding:110px clamp(24px,7vw,130px)}
+.members-label{margin-bottom:25px}
+.members-quote p{font-style:normal;font-size:clamp(32px,3.5vw,54px);line-height:1.08}
+.members-quote cite{font-style:normal;color:#bbb;font-size:18px;font-weight:400;margin-top:20px}
+.members-application>p{color:#d0d0d0;font-size:19px;line-height:1.55}
+.members-groups{background-color:#02040a;background-image:linear-gradient(to bottom,#02040a 0%,rgba(2,5,14,.58) 20%,rgba(2,5,14,.68) 76%,#02040a 100%),linear-gradient(90deg,rgba(0,0,0,.48),rgba(0,0,0,.32)),url('assets/iss-milky-way.webp');background-size:cover;background-position:center 57%;padding:105px clamp(24px,7vw,130px)}
+.members-group{border:0;padding-top:28px}
+.members-group-number,.members-group-code{color:#aaa}
+.members-group h3{font-size:clamp(24px,2.3vw,34px)}
+.members-group p{color:#c5c5c5;font-size:17px}
+.members-directory{background-color:#02040a;background-image:linear-gradient(to bottom,#02040a 0%,rgba(2,5,13,.45) 12%,rgba(2,5,13,.56) 80%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.24),rgba(0,0,0,.08)),url('assets/mission-starfield.webp');background-size:cover;background-position:center top;padding:105px clamp(24px,7vw,130px)}
+.members-past{background-color:#000;background-image:linear-gradient(to bottom,#000 0%,rgba(3,5,13,.67) 18%,rgba(3,5,13,.62) 76%,#000 100%),url('assets/object-galaxy.webp');background-size:cover;background-position:center 48%;padding:105px clamp(24px,7vw,130px) 125px}
+.members-past .members-directory-section{margin-bottom:0}
+.members-past .member-description{color:#d4d4d4}
+.members-directory-head{text-align:left}
+.members-directory-head h2{font-size:clamp(42px,5vw,72px)}
+.members-directory-head p{color:#bbb}
+.members-directory-section>h2{text-align:left;border:0;padding-top:25px;font-size:clamp(26px,3vw,40px)}
+.member-portrait{background:rgba(2,6,15,.76);color:#b3c5de}
+.member-profile:hover .member-portrait{background:rgba(17,28,47,.9);color:#fff}
+.member-profile h3{color:#fff;font-size:17px}
+.member-role{color:#ccc}
+.member-description{color:#999}
+.members-source{color:#aaa}
+.site-footer{padding:85px clamp(24px,7vw,130px) 30px;background:#000;background-image:linear-gradient(90deg,rgba(0,0,0,.97),rgba(0,0,0,.9) 58%,rgba(0,0,0,.76)),url('assets/objects-of-interests-5.jpg');background-size:cover;background-position:center,80% center;border-top:1px solid #222}
+.members-page .site-footer{border-top:0}
+.site-footer .footer-main{grid-template-columns:1.5fr 1fr 1.3fr;gap:35px;padding-bottom:65px}
+.footer-brand{font-size:clamp(28px,3vw,44px);letter-spacing:.08em}
+.footer-identity p{font-size:14px;color:#aaa;text-transform:capitalize;letter-spacing:.05em}
+.footer-column h2{font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:17px}
+.footer-column a{font-size:15px;color:#bbb}
+.site-footer .footer-social a{color:#fff}
+.site-footer .footer-social a:hover{color:#aaa}
+.site-footer .footer-social svg{width:23px;height:23px}
+.site-footer .footer-bottom{border:0;justify-content:center;text-align:center}
+.footer-bottom small{font-size:12px;color:#aaa;letter-spacing:.05em}
+@media(max-width:1150px){.mobile-nav{top:78px;height:calc(100svh - 78px);padding:35px 6vw}.mobile-nav a{font-size:clamp(27px,5vw,46px);font-weight:700}.mobile-nav a span{color:#aaa}}
+@media(max-width:780px){.site-header,.members-page .site-header{height:68px;padding:0 20px}.brand{min-width:0}.brand-type strong{font-size:16px}.brand-type small{font-size:7px}.mobile-nav{top:68px;height:calc(100svh - 68px);padding:35px 24px}.hero{min-height:640px;height:100svh}.hero-nebula{background-position:54% center}.hero:before{background:linear-gradient(0deg,rgba(0,0,0,.9),rgba(0,0,0,.08) 75%)}.hero-content{left:24px;right:24px;bottom:105px}.hero h1{font-size:clamp(43px,9vw,68px);margin:15px 0}.hero-intro{font-size:18px}.hero-image-credit{right:20px;bottom:13px;max-width:200px;text-align:right}.mission{min-height:850px}.mission-grid{grid-template-columns:1fr}.mission h2{font-size:clamp(44px,8vw,68px)}.mission-grid>div{max-width:620px}.video-links{padding:72px 24px}.join-band{min-height:780px;padding:100px 24px 110px}.join-band h2{font-size:clamp(48px,9vw,68px)}.page-hero,.members-page-head{min-height:78svh;padding:130px 24px 90px}.page-hero h1,.members-page-head h1{font-size:clamp(44px,9vw,68px)}.object-item{grid-template-columns:1fr}.object-item:nth-child(even) .object-photo{order:0}.object-photo{min-height:370px}.object-text{padding:55px 24px 70px}.ado-feature{grid-template-columns:1fr}.ado-feature>div:first-child{min-height:490px;max-height:650px}.ado-feature>div:last-child{padding:70px 24px}.ado-details{grid-template-columns:1fr}.ado-details h2,.ado-details>div{grid-column:1;grid-row:auto}.members-intro,.members-groups,.members-directory{padding:75px 24px}.members-page-head p{margin:0}.site-footer{padding:70px 24px 30px}.site-footer .footer-main{grid-template-columns:1fr 1fr}.footer-identity{grid-column:1/-1}}
+@media(max-width:520px){.hero h1{font-size:clamp(38px,10vw,54px)}.hero-ctas{align-items:flex-start;flex-direction:column}.hero-ctas .button{min-width:210px}.join-band>div{flex-direction:column;align-items:flex-start;gap:12px}.page-hero,.members-page-head{min-height:72svh}.page-hero h1,.members-page-head h1{font-size:clamp(42px,10vw,58px)}.site-footer .footer-main{grid-template-columns:1fr;gap:42px}.footer-identity{grid-column:auto}.footer-column{gap:9px}.gallery-grid{grid-template-columns:1fr}.gallery-item:first-child{grid-row:auto;min-height:430px}.gallery-item{min-height:330px}.members-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.members-past{padding:75px 24px 90px}}
+@media(prefers-reduced-motion:reduce){.hero-nebula{animation:none}.button,.arrow-link,.text-link,.members-application-links a{transition:none}}
+
+/* Keep the Milky Way visible behind the centered welcome text. */
+.hero:before{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.48) 45%,rgba(0,0,0,.66) 80%,rgba(0,0,0,.9))}
+@media(max-width:780px){.hero{height:auto;min-height:100svh;padding:110px 24px 85px}.hero .hero-nebula{background-size:cover;background-position:50% center}.hero:before{background:linear-gradient(180deg,rgba(0,0,0,.58),rgba(0,0,0,.58) 50%,rgba(0,0,0,.82) 85%,#000)}.hero .hero-content{position:relative;top:auto;bottom:auto;left:auto;right:auto;max-width:660px;text-align:center}.hero h1{font-size:clamp(44px,8.5vw,62px);margin:0 0 20px}.hero-copy p{font-size:17px;line-height:1.5}.hero .hero-ctas{justify-content:center}}
+@media(max-width:780px){.join-band{background-image:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,.24) 70%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 85%),url('assets/comet-lunar-horizon.webp');background-size:cover,cover,auto 70%;background-position:center,center,40% top;background-repeat:no-repeat;background-color:#020715}}
+@media(max-width:780px){.brand-mark,.members-page .brand-mark{width:70px;height:62px}.brand-mark img{width:95px;height:66px}.brand-type{transform:translateY(4px)}.brand-type small,.members-page .brand-type small{font-size:10px}}
+@media(max-width:780px){.mission-overview{min-height:0}.mission-intro{margin-bottom:70px}.mission-overview .mission-intro h2{font-size:clamp(42px,8vw,58px)}.mission-intro>p{font-size:19px}.mission-feature{grid-template-columns:1fr;gap:32px;padding:70px 0}.mission-feature-reverse .mission-feature-media{order:0}.mission-feature-copy h3{font-size:clamp(35px,8vw,54px)}.mission-feature-copy>p:last-child{font-size:18px}.mission-feature-media{aspect-ratio:1.2}}
+@media(max-width:780px){.join-band{min-height:700px;padding:70px 24px 90px}.join-band h2{font-size:clamp(42px,8vw,58px)}}
+@media(max-width:520px){.hero .hero-ctas{flex-direction:column;align-items:center}}
+
+/* Welcome copy and original club photographs share the homepage hero. */
+.hero{padding-inline:clamp(28px,5vw,96px)}
+.hero:before{background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.42) 65%,rgba(0,0,0,.56)),linear-gradient(0deg,rgba(0,0,0,.8),transparent 48%)}
+.hero-layout{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr);align-items:center;gap:clamp(44px,5vw,90px);width:100%;max-width:1600px;margin:auto}
+.hero .hero-content{max-width:none;text-align:left}
+.hero h1{font-size:clamp(52px,5vw,76px)}
+.hero-copy{max-width:none;margin:0}
+.hero-copy p{font-size:clamp(17px,1.28vw,20px);line-height:1.5;margin:0 0 18px}
+.hero .hero-ctas{justify-content:flex-start}
+.hero-carousel{width:100%;max-width:500px;min-width:0;justify-self:center;text-align:center;color:#fff}
+.hero-carousel-stage{position:relative;width:100%;aspect-ratio:1;overflow:hidden;background:#050916;touch-action:pan-y;cursor:grab}
+.hero-carousel-stage:active{cursor:grabbing}
+.hero-carousel-track{display:flex;width:100%;height:100%;transform:translateX(-100%);transition:transform .58s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.hero-carousel-slide{flex:0 0 100%;width:100%;height:100%}
+.hero-carousel-slide img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.hero-carousel-slide--club-night img{object-position:center 75%}
+.hero-carousel-caption{min-height:1.5em;margin:13px 0 8px;color:#fff;font-size:15px;line-height:1.5}
+.hero-carousel-dots{display:flex;align-items:center;justify-content:center;gap:7px;min-height:20px}
+.hero-carousel-dots button{width:8px;height:8px;min-width:8px;padding:0;border:0;border-radius:999px;background:#999ca2;cursor:pointer;transition:width .48s cubic-bezier(.2,.75,.25,1),min-width .48s cubic-bezier(.2,.75,.25,1),background .25s}
+.hero-carousel-dots button[aria-pressed="true"]{width:34px;min-width:34px;background:#fff;animation:hero-dot-merge .55s cubic-bezier(.2,.75,.25,1) both}
+.hero-carousel-dots button:hover{background:#fff}
+@keyframes hero-dot-merge{0%{width:8px;min-width:8px}58%{width:41px;min-width:41px}100%{width:34px;min-width:34px}}
+@media(max-width:1050px){.hero-layout{grid-template-columns:minmax(0,1fr) minmax(290px,.78fr);gap:36px}.hero h1{font-size:clamp(48px,5vw,64px)}.hero-copy p{font-size:17px}}
+@media(max-width:780px){.hero{height:auto;min-height:100svh;padding:112px 24px 82px}.hero-layout{grid-template-columns:1fr;gap:48px;max-width:680px}.hero .hero-content{text-align:left}.hero .hero-ctas{justify-content:flex-start}.hero-carousel{max-width:460px}.hero:before{background:linear-gradient(180deg,rgba(0,0,0,.68),rgba(0,0,0,.58) 55%,rgba(0,0,0,.82))}}
+@media(max-width:520px){.hero{padding:105px 20px 75px}.hero-layout{gap:40px}.hero h1{font-size:clamp(42px,11vw,54px)}.hero-copy p{font-size:16px}.hero .hero-ctas{align-items:flex-start}.hero-carousel-caption{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.hero-carousel-track,.hero-carousel-dots button{transition:none}.hero-carousel-dots button[aria-pressed="true"]{animation:none}}
+
+/* Place the join invitation near the top of its image section. */
+.join-band{min-height:70svh;justify-content:flex-start;padding-top:clamp(90px,11vh,125px);padding-bottom:clamp(70px,8vh,100px)}
+@media(max-width:780px){.join-band{min-height:600px;justify-content:flex-start;padding-top:80px;padding-bottom:80px}}
+
+/* Fade the comet landscape into the starry footer without a hard seam. */
+.site-footer{border-top:0}
+body[data-page="index"] .join-band{position:relative;isolation:isolate}
+body[data-page="index"] .join-band::after{content:'';position:absolute;z-index:0;inset:auto 0 0;height:clamp(180px,28vw,300px);background:linear-gradient(180deg,transparent 0%,rgba(2,6,12,.28) 34%,#02060c 100%);pointer-events:none}
+body[data-page="index"] .join-band>*{position:relative;z-index:1}
+body[data-page="index"] .site-footer{background-color:#02060c;background-image:linear-gradient(180deg,#02060c 0%,rgba(2,6,12,.95) 38px,rgba(2,6,12,.5) 120px,transparent 240px),linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.75) 58%,rgba(0,0,0,.64)),url('assets/objects-of-interests-5.jpg');background-size:cover;background-position:center,center,80% center}
+
+/* Let the celestial object entries flow without dividing rules. */
+body[data-page="objects-of-interest"] .object-item{border-top:0}
+
+/* Events archive: the original workshop, meteor shower features, and full 2022 calendar. */
+body[data-page="events"] .events-page-hero{min-height:58svh;padding-bottom:clamp(70px,8vw,120px)}
+.events-page-body{padding:0 clamp(24px,5vw,80px) clamp(90px,9vw,150px);background-color:#030711;background-image:linear-gradient(180deg,rgba(3,7,17,.94),rgba(3,7,17,.96)),url('assets/mission-starfield.webp');background-size:cover,1100px auto;background-repeat:no-repeat,repeat;color:#fff}
+.events-container{width:100%;max-width:1280px;margin:0 auto}
+.events-page-body h2{margin:0 0 34px;font-size:clamp(30px,2.7vw,40px);line-height:1.1;text-transform:none;letter-spacing:-.025em}
+.events-past{padding-top:clamp(72px,7vw,110px);padding-bottom:clamp(90px,9vw,140px)}
+.events-workshop{width:100%;padding:clamp(30px,4vw,58px);background:rgba(255,255,255,.055)}
+.events-workshop h3{margin:0 0 18px;font-size:clamp(22px,1.9vw,29px);line-height:1.2;text-transform:none;letter-spacing:-.015em}
+.events-workshop p{margin:0;color:#c8d3e0;font-size:clamp(17px,1.5vw,21px);line-height:1.5}
+.events-showers{padding-bottom:clamp(100px,10vw,160px)}
+.events-shower-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.events-shower-card{min-width:0;background:rgba(11,19,32,.88);overflow:hidden}
+.events-shower-card img{display:block;width:100%;height:auto;aspect-ratio:1.4;object-fit:contain;background:#000}
+.events-shower-copy{padding:clamp(24px,2.8vw,38px)}
+.events-shower-copy h3{margin:0 0 18px;font-size:clamp(20px,1.7vw,25px);line-height:1.2;text-transform:none;letter-spacing:-.012em}
+.events-shower-copy p{margin:0;color:#c9d1dc;font-size:17px;line-height:1.6}
+.events-shower-card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.events-shower-card:last-child img{height:100%;aspect-ratio:auto;max-height:470px}
+.events-inline-link{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.events-inline-link:hover{color:#9acbff}
+.events-calendar h2{margin-bottom:42px}
+.events-calendar h2 span{color:#98caff}
+.events-calendar-groups{display:grid;gap:24px}
+.events-calendar-group{display:grid;grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr);column-gap:clamp(40px,6vw,90px);padding:clamp(28px,3.3vw,50px);background:rgba(12,21,35,.78)}
+.events-calendar-group h3{grid-column:1/-1;margin:0 0 26px;color:#a9c8e8;font-size:clamp(19px,1.6vw,23px);font-weight:400;line-height:1.2;text-transform:none}
+.events-calendar-dates{list-style:none;margin:0;padding:0}
+.events-calendar-dates li{margin:0 0 10px;color:#edf2fa;font-size:16px;line-height:1.5}
+.events-calendar-notes p{margin:0 0 22px;color:#cbd4e0;font-size:16px;line-height:1.65}
+.events-calendar-notes p:last-child{margin-bottom:0}
+.events-calendar-notes strong{color:#a9d2ff;font-weight:700}
+@media(max-width:780px){body[data-page="events"] .events-page-hero{min-height:55svh}.events-page-body{padding-inline:24px}.events-past{padding-top:65px;padding-bottom:85px}.events-showers{padding-bottom:95px}.events-shower-grid{grid-template-columns:1fr;gap:20px}.events-shower-card:last-child{grid-column:auto;display:block}.events-shower-card:last-child img{height:auto;aspect-ratio:1.4}.events-calendar-group{grid-template-columns:1fr;gap:30px}.events-calendar-group h3{grid-column:auto;margin-bottom:0}}
+@media(max-width:520px){body[data-page="events"] .events-page-hero{min-height:50svh}.events-page-body{padding-inline:20px}.events-page-body h2{font-size:clamp(28px,7vw,34px)}.events-shower-copy p,.events-calendar-notes p{font-size:16px}.events-calendar-dates li{font-size:15px}.events-calendar-group{padding:26px 22px}}
+
+/* Activities Around: current stories in the image-and-copy layout of the club's original page. */
+body[data-page="activities-around"] .activities-page-hero{min-height:47svh;justify-content:center;padding-top:110px;padding-bottom:70px;background-image:linear-gradient(90deg,rgba(3,7,17,.44),rgba(3,7,17,.13)),url('assets/mission-starfield.webp');background-size:cover;background-position:center}
+body[data-page="activities-around"] .activities-page-hero::before{background:linear-gradient(180deg,rgba(3,7,17,.2),rgba(3,7,17,.14) 65%,rgba(3,7,17,.55))}
+.activities-page-hero h1{max-width:900px;margin:0;font-size:clamp(42px,4.4vw,66px);font-weight:400;line-height:1.12;letter-spacing:-.02em}
+.activities-page-body{background:linear-gradient(180deg,#f3f4f6 0%,#f3f4f6 calc(100% - 160px),#000 100%);color:#151c28;padding:14px clamp(24px,5vw,80px) 160px}
+.activities-feed{max-width:1180px;margin:0 auto}
+.activity-story{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.12fr);align-items:center;gap:clamp(28px,4vw,58px);padding:clamp(42px,5vw,72px) 0;border-bottom:1px solid #d8dce3}
+.activity-story:last-child{border-bottom:0}
+.activity-story-media{min-width:0;margin:0}
+.activity-story-media a{display:block;overflow:hidden;background:#0b1421}
+.activity-story-media img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover;transition:transform .45s ease}
+.activity-story-media a:hover img{transform:scale(1.035)}
+.activity-story-media figcaption{margin-top:8px;color:#647080;font-size:12px;line-height:1.4}
+.activity-story-content{max-width:650px}
+.activity-story-meta{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 15px;color:#526176;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+.activity-story-content h2{margin:0 0 20px;font-size:clamp(26px,2.7vw,39px);font-weight:400;line-height:1.17;letter-spacing:-.02em}
+.activity-story-content>p:not(.activity-story-meta){margin:0 0 22px;color:#323c4b;font-size:clamp(16px,1.25vw,18px);line-height:1.65}
+.activity-story-link{color:#172f52;font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.activity-story-link:hover{color:#436eab}
+@media(max-width:760px){body[data-page="activities-around"] .activities-page-hero{min-height:42svh;padding:110px 24px 55px}.activities-page-hero h1{font-size:clamp(40px,8vw,54px)}.activities-page-body{padding-inline:24px}.activity-story{grid-template-columns:1fr;gap:22px;padding:46px 0}.activity-story-media img{aspect-ratio:1.55}.activity-story-content h2{font-size:clamp(27px,5vw,36px)}}
+
+/* Carry the night sky through the Events page and soften both joins. */
+body[data-page="events"] .events-page-hero::before{background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(3,7,17,.18) 56%,rgba(3,7,17,.7) 82%,#030711 100%),linear-gradient(90deg,rgba(0,0,0,.42),transparent 70%)}
+body[data-page="events"] .events-page-body{background-image:linear-gradient(180deg,#030711 0%,rgba(3,7,17,.68) 190px,rgba(3,7,17,.7) calc(100% - 240px),#030711 100%),url('assets/mission-starfield.webp');background-size:100% 100%,1100px auto;background-position:center top;background-repeat:no-repeat,repeat}
+body[data-page="events"] .site-footer{background-color:#030711;background-image:linear-gradient(180deg,#030711 0%,rgba(3,7,17,.92) 65px,rgba(3,7,17,.45) 155px,transparent 260px),linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.76) 58%,rgba(0,0,0,.64)),url('assets/objects-of-interests-5.jpg');background-size:cover;background-position:center,center,80% center}
+
+/* Advanced Darksky Observatory: original site content and photo archive. */
+body[data-page="ado"] .page-hero::before{background:linear-gradient(180deg,rgba(0,0,0,.24),rgba(3,7,17,.3) 65%,#030711 100%),linear-gradient(90deg,rgba(0,0,0,.38),transparent 75%)}
+.ado-page-body{background-color:#030711;background-image:linear-gradient(180deg,#030711 0%,rgba(3,7,17,.72) 230px,rgba(3,7,17,.74) calc(100% - 220px),#030711 100%),url('assets/mission-starfield.webp');background-size:100% 100%,1100px auto;background-position:center top;background-repeat:no-repeat,repeat;color:#fff}
+.ado-introduction{max-width:1080px;margin:0 auto;padding:clamp(72px,7vw,110px) 24px clamp(65px,7vw,105px);text-align:center}
+.ado-introduction p{margin:0 auto 20px;font-size:clamp(18px,1.8vw,25px);line-height:1.5}
+.ado-introduction p:last-child{margin-bottom:0}
+.ado-content{width:min(100% - 48px,1280px);margin:0 auto;padding-bottom:clamp(80px,8vw,130px)}
+.ado-media{display:grid;grid-template-columns:minmax(190px,.8fr) minmax(0,3.2fr);gap:24px;align-items:stretch}
+.ado-telescope-photo{min-width:0;margin:0;overflow:hidden;background:#05080d}
+.ado-telescope-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.ado-gallery{min-width:0;text-align:center}
+.ado-gallery-stage{width:100%;aspect-ratio:1.5;overflow:hidden;background:#05080d;touch-action:pan-y;cursor:grab}
+.ado-gallery-stage:active{cursor:grabbing}
+.ado-gallery-track{display:flex;width:100%;height:100%;transform:translateX(-100%);transition:transform .58s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.ado-gallery-slide{flex:0 0 100%;width:100%;height:100%}
+.ado-gallery-slide img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.ado-gallery-dots{display:flex;justify-content:center;align-items:center;gap:7px;min-height:32px;margin-top:10px}
+.ado-gallery-dots button{width:8px;height:8px;min-width:8px;padding:0;border:0;border-radius:999px;background:#999ca2;cursor:pointer;transition:width .48s cubic-bezier(.2,.75,.25,1),min-width .48s cubic-bezier(.2,.75,.25,1),background .25s}
+.ado-gallery-dots button[aria-pressed="true"]{width:34px;min-width:34px;background:#fff;animation:hero-dot-merge .55s cubic-bezier(.2,.75,.25,1) both}
+.ado-gallery-dots button:hover{background:#fff}
+.ado-facts{max-width:1180px;margin:clamp(70px,7vw,110px) auto 0;padding-left:25px;display:grid;gap:18px;list-style:square}
+.ado-facts li{padding-left:7px;color:#dce4ef;font-size:clamp(17px,1.35vw,20px);line-height:1.6}
+.ado-facts li::marker{color:#a6c9ef}
+.ado-people{padding:clamp(65px,7vw,105px) clamp(24px,5vw,80px) clamp(85px,8vw,125px);background:rgba(15,28,48,.48)}
+.ado-people-inner{display:grid;grid-template-columns:minmax(240px,.9fr) minmax(0,1.7fr);gap:clamp(45px,7vw,110px);width:100%;max-width:1180px;margin:0 auto}
+.ado-contact-group h2{margin:0 0 25px;font-size:clamp(25px,2.5vw,36px);line-height:1.15;text-transform:none}
+.ado-contact-group p{margin:0 0 11px;color:#dce4ef;font-size:17px;line-height:1.45;overflow-wrap:anywhere}
+.ado-students>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+body[data-page="ado"] .site-footer{background-color:#030711;background-image:linear-gradient(180deg,#030711 0%,rgba(3,7,17,.9) 70px,rgba(3,7,17,.45) 160px,transparent 260px),linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.76) 58%,rgba(0,0,0,.64)),url('assets/objects-of-interests-5.jpg');background-size:cover;background-position:center,center,80% center}
+@media(max-width:780px){.ado-content{width:min(100% - 40px,640px)}.ado-media{grid-template-columns:1fr;gap:30px}.ado-gallery{order:0}.ado-telescope-photo{order:1;justify-self:center;width:min(240px,70%);height:360px}.ado-facts{margin-top:70px}.ado-people-inner{grid-template-columns:1fr;gap:45px}}
+@media(max-width:520px){.ado-introduction{padding:65px 20px}.ado-introduction p{font-size:18px}.ado-content{width:calc(100% - 40px)}.ado-gallery-stage{aspect-ratio:1.3}.ado-facts{gap:16px;margin-top:60px}.ado-facts li{font-size:16px}.ado-students>div{grid-template-columns:1fr;gap:25px}.ado-people{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){.ado-gallery-track,.ado-gallery-dots button{transition:none}.ado-gallery-dots button[aria-pressed="true"]{animation:none}}
+
+/* Blend the ADO contacts into the same night sky above and the footer below. */
+body[data-page="ado"] .ado-people{position:relative;isolation:isolate;overflow:hidden;background:transparent}
+body[data-page="ado"] .ado-people::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(90deg,rgba(3,7,17,.82),rgba(3,7,17,.5) 58%,rgba(3,7,17,.7)),url('assets/star-trails-madeira.webp');background-size:cover;background-position:center,center 46%;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 66%,transparent 100%)}
+body[data-page="ado"] .ado-people-inner{position:relative;z-index:1}
+
+/* Preserve each photograph's own proportions and let the dated set flow into columns. */
+body[data-page="gallery"] .gallery-section{padding-bottom:0}
+body[data-page="gallery"] .gallery-archive{padding:clamp(65px,6vw,90px) clamp(20px,5vw,70px) clamp(90px,8vw,125px);color:#fff;background-color:#020414;background-image:linear-gradient(180deg,#000 0%,rgba(2,3,19,.5) 20%,rgba(2,3,19,.6) 78%,#000 100%),url('assets/mission-starfield.webp');background-size:cover;background-position:center,center 45%}
+body[data-page="gallery"] .gallery-grid--archive{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7.1fr);gap:32px;align-items:start;max-width:1240px;margin:0 auto}
+body[data-page="gallery"] .gallery-grid--recent{display:block;columns:4;column-gap:12px;margin-top:30px}
+body[data-page="gallery"] .gallery-item,body[data-page="gallery"] .gallery-item:first-child{display:block;width:100%;height:auto;min-height:0;aspect-ratio:auto;grid-column:auto;grid-row:auto;margin:0;padding:0;border:0;background:transparent;overflow:visible;line-height:0}
+body[data-page="gallery"] .gallery-grid--recent .gallery-item{break-inside:avoid;margin-bottom:12px}
+body[data-page="gallery"] .gallery-item img,body[data-page="gallery"] .gallery-item:nth-child(2) img{position:static;display:block;width:100%;height:auto;padding:0;object-fit:initial;filter:none;transition:opacity .25s ease}
+body[data-page="gallery"] .gallery-item:hover img{transform:none;opacity:.82}
+body[data-page="gallery"] .gallery-item:focus-visible{outline:2px solid #fff;outline-offset:4px}
+body[data-page="gallery"] .gallery-item::after{display:none}
+body[data-page="gallery"] .gallery-period-heading{margin:0;color:#fff;font:700 clamp(30px,3.4vw,50px)/1.05 D-DIN,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+body[data-page="gallery"] .gallery-archive-heading{max-width:1240px;margin:0 auto clamp(50px,5vw,70px);color:#fff;text-align:center;font:600 clamp(25px,2.4vw,34px)/1.2 Georgia,'Times New Roman',serif;letter-spacing:0;text-transform:none}
+body[data-page="gallery"] .lightbox figcaption{display:none}
+@media(max-width:900px){body[data-page="gallery"] .gallery-grid--recent{columns:2 240px}}
+@media(max-width:600px){body[data-page="gallery"] .gallery-grid--archive{grid-template-columns:1fr;gap:24px}body[data-page="gallery"] .gallery-grid--recent{columns:1}body[data-page="gallery"] .gallery-archive-heading{margin-bottom:40px}}
+
+/* Page headings use title case; footer headings keep their existing styling. */
+#main :is(h1,h2,h3,h4,h5,h6){text-transform:capitalize}
+
+/* Keep navigation and calls to action in title case without changing the footer. */
+#app :is(.desktop-nav,.mobile-nav) a,#main :is(.button,.arrow-link,.text-link,.members-application-links a,button){text-transform:capitalize}
+@media(max-width:780px){.brand-type strong,.members-page .brand-type strong{font-size:18px}}
