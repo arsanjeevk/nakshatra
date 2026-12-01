@@ -753,7 +753,7 @@ const galleryTile = (image, index) => `
   </button>
 `;
 
-const galleryPage = `${pageHead('06 / GALLERY', 'Through the <em>lens.</em>', 'Telescope views and moments from Nakshatra.')}
+const galleryPage = `${pageHead('06 / GALLERY', 'Through the <em>lens</em>', 'Telescope views and moments from Nakshatra.')}
   <section class="section-pad gallery-section">
     <h3 class="gallery-period-heading">October–November 2026</h3>
     <div class="gallery-grid gallery-grid--recent">
