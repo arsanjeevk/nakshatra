@@ -190,7 +190,7 @@ const home = `${hero}
           <h3>For school &amp; college students</h3>
           <p>With a large telescope, young students can study celestial objects in greater detail. Stargazing training, observing astronomical transients, and working with celestial images help build a deeper connection with space.</p>
         </div>
-        <figure class="mission-feature-media"><img src="assets/home-students-astronomy-workshop.webp" alt="Students learning to identify lunar craters and celestial objects from telescope images" loading="lazy" decoding="async"></figure>
+        <figure class="mission-feature-media"><img src="assets/home-slide-telescope-demo.webp" alt="Children and visitors taking part in a Nakshatra telescope observation session" loading="lazy" decoding="async"></figure>
       </article>
     </div>
   </section>
