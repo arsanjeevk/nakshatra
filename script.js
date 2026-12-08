@@ -168,32 +168,6 @@ const hero = `
 `;
 
 const home = `${hero}
-  <section class="mission mission-overview section-pad" id="mission" aria-labelledby="mission-title">
-    <div class="mission-intro">
-      <div>
-        <h2 id="mission-title">What do we do?</h2>
-      </div>
-      <p>Nakshatra Astronomy Club, part of the Department of Physics at IIT Hyderabad, brings astronomy closer through observation sessions, science explanations, and public lectures.</p>
-    </div>
-    <div class="mission-features">
-      <article class="mission-feature">
-        <div class="mission-feature-copy">
-          <p class="eyebrow">LOOK THROUGH THE TELESCOPE</p>
-          <h3>Astronomy observation sessions</h3>
-          <p>Our observation sessions use the club’s 14-inch telescope to explore celestial events, nebulae, and planets. Informal discussions and small quizzes turn each session into a shared discovery.</p>
-        </div>
-        <figure class="mission-feature-media"><img src="assets/home-1.jpg" alt="Nakshatra members looking through a telescope under a crescent Moon" loading="lazy" decoding="async"></figure>
-      </article>
-      <article class="mission-feature mission-feature-reverse">
-        <div class="mission-feature-copy">
-          <p class="eyebrow">PASS ON THE CURIOSITY</p>
-          <h3>For school &amp; college students</h3>
-          <p>With a large telescope, young students can study celestial objects in greater detail. Stargazing training, observing astronomical transients, and working with celestial images help build a deeper connection with space.</p>
-        </div>
-        <figure class="mission-feature-media"><img src="assets/home-slide-telescope-demo.webp" alt="Children and visitors taking part in a Nakshatra telescope observation session" loading="lazy" decoding="async"></figure>
-      </article>
-    </div>
-  </section>
   <section class="home-spotlight" id="spotlight" aria-labelledby="home-spotlight-title">
     <div class="home-spotlight-inner">
       <div class="home-spotlight-copy">
@@ -223,6 +197,32 @@ const home = `${hero}
         </figure>
         <p class="home-spotlight-credit">Images: IIT Hyderabad</p>
       </div>
+    </div>
+  </section>
+  <section class="mission mission-overview section-pad" id="mission" aria-labelledby="mission-title">
+    <div class="mission-intro">
+      <div>
+        <h2 id="mission-title">What do we do?</h2>
+      </div>
+      <p>Nakshatra Astronomy Club, part of the Department of Physics at IIT Hyderabad, brings astronomy closer through observation sessions, science explanations, and public lectures.</p>
+    </div>
+    <div class="mission-features">
+      <article class="mission-feature">
+        <div class="mission-feature-copy">
+          <p class="eyebrow">LOOK THROUGH THE TELESCOPE</p>
+          <h3>Astronomy observation sessions</h3>
+          <p>Our observation sessions use the club’s 14-inch telescope to explore celestial events, nebulae, and planets. Informal discussions and small quizzes turn each session into a shared discovery.</p>
+        </div>
+        <figure class="mission-feature-media"><img src="assets/home-1.jpg" alt="Nakshatra members looking through a telescope under a crescent Moon" loading="lazy" decoding="async"></figure>
+      </article>
+      <article class="mission-feature mission-feature-reverse">
+        <div class="mission-feature-copy">
+          <p class="eyebrow">PASS ON THE CURIOSITY</p>
+          <h3>For school &amp; college students</h3>
+          <p>With a large telescope, young students can study celestial objects in greater detail. Stargazing training, observing astronomical transients, and working with celestial images help build a deeper connection with space.</p>
+        </div>
+        <figure class="mission-feature-media"><img src="assets/home-slide-telescope-demo.webp" alt="Children and visitors taking part in a Nakshatra telescope observation session" loading="lazy" decoding="async"></figure>
+      </article>
     </div>
   </section>
   <section class="video-links">
