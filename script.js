@@ -207,13 +207,22 @@ const home = `${hero}
             <span>IN THE NEWS</span>
             <a href="https://timesofindia.indiatimes.com/city/hyderabad/iith-team-captures-snaps-of-nasa-spacecraft-during-earth-flyby/articleshow/136487958.cms" target="_blank" rel="noopener noreferrer">Times of India</a>
             <a href="https://dailypioneer.com/hyderabad/iit-hyderabad-team-captures-imagesof-nasas-europa-clipper" target="_blank" rel="noopener noreferrer">The Daily Pioneer</a>
+            <a href="https://telanganatoday.com/iith-team-observes-europa-clipper" target="_blank" rel="noopener noreferrer">Telangana Today</a>
           </div>
         </div>
       </div>
-      <figure class="home-spotlight-image">
-        <img src="assets/europa-clipper-iith-2026.webp" alt="IIT Hyderabad poster announcing the team's Europa Clipper observation" width="1080" height="1350" loading="lazy" decoding="async">
-        <figcaption>Image: IIT Hyderabad</figcaption>
-      </figure>
+      <div class="home-spotlight-gallery" aria-label="Europa Clipper observation photos">
+        <figure class="home-spotlight-image home-spotlight-poster">
+          <img src="assets/europa-clipper-iith-2026.webp" alt="IIT Hyderabad poster announcing the team's Europa Clipper observation" width="1080" height="1350" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-spotlight-image home-spotlight-team-one">
+          <img src="gallary/IITH Team-1.jpeg" alt="IIT Hyderabad observation team beside a large telescope on a rooftop at night" width="1600" height="1200" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-spotlight-image home-spotlight-team-two">
+          <img src="gallary/IITH Team-2.jpeg" alt="IIT Hyderabad students and researchers with their telescope during the Europa Clipper observation" width="1600" height="1200" loading="lazy" decoding="async">
+        </figure>
+        <p class="home-spotlight-credit">Images: IIT Hyderabad</p>
+      </div>
     </div>
   </section>
   <section class="video-links">
