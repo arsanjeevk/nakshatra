@@ -195,7 +195,6 @@ const home = `${hero}
         <figure class="home-spotlight-image home-spotlight-team-two">
           <img src="gallary/IITH Team-2.jpeg" alt="IIT Hyderabad students and researchers with their telescope during the Europa Clipper observation" width="1600" height="1200" loading="lazy" decoding="async">
         </figure>
-        <p class="home-spotlight-credit">Images: IIT Hyderabad</p>
       </div>
     </div>
   </section>
@@ -240,7 +239,7 @@ const home = `${hero}
   </section>
   <section class="join-band" id="join">
     <p class="eyebrow">EVERY GREAT JOURNEY BEGINS WITH A QUESTION</p>
-    <h2>Bring your <em>curiosity.</em></h2>
+    <h2>Bring your <em>curiosity</em></h2>
     <p>Join Nakshatra, or request a visit to the telescope if you are outside IIT Hyderabad.</p>
     <div>
       ${ext(LINK.join, 'Join Nakshatra', 'button button-light')}
