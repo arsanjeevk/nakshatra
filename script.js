@@ -194,6 +194,28 @@ const home = `${hero}
       </article>
     </div>
   </section>
+  <section class="home-spotlight" id="spotlight" aria-labelledby="home-spotlight-title">
+    <div class="home-spotlight-inner">
+      <div class="home-spotlight-copy">
+        <p class="eyebrow">RECENT ACTIVITY · 4 DECEMBER 2026</p>
+        <h2 id="home-spotlight-title">Spotlight</h2>
+        <h3>Europa Clipper, seen from IIT Hyderabad</h3>
+        <p>Nakshatra members and IIT Hyderabad faculty joined NASA JPL scientist Dr Murthy Gudipati to capture images of Europa Clipper during its Earth flyby. Their observation was part of the global Eyes on Europa campaign.</p>
+        <div class="home-spotlight-links">
+          <a class="button" href="https://www.instagram.com/p/DgkhG97k4Lr/?evlk=MWtjaTJncHc5OWU1Ng%3D%3D" target="_blank" rel="noopener noreferrer">See the observation</a>
+          <div class="home-spotlight-press" aria-label="News coverage">
+            <span>IN THE NEWS</span>
+            <a href="https://timesofindia.indiatimes.com/city/hyderabad/iith-team-captures-snaps-of-nasa-spacecraft-during-earth-flyby/articleshow/136487958.cms" target="_blank" rel="noopener noreferrer">Times of India</a>
+            <a href="https://dailypioneer.com/hyderabad/iit-hyderabad-team-captures-imagesof-nasas-europa-clipper" target="_blank" rel="noopener noreferrer">The Daily Pioneer</a>
+          </div>
+        </div>
+      </div>
+      <figure class="home-spotlight-image">
+        <img src="assets/europa-clipper-iith-2026.webp" alt="IIT Hyderabad poster announcing the team's Europa Clipper observation" width="1080" height="1350" loading="lazy" decoding="async">
+        <figcaption>Image: IIT Hyderabad</figcaption>
+      </figure>
+    </div>
+  </section>
   <section class="video-links">
     <div class="video-links-inner">
       <p class="eyebrow">FROM THE ORIGINAL SITE</p>
